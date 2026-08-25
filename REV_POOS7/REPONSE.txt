@@ -1,0 +1,33 @@
+henri@SH:~/DocProjet/C++/REV_POOS7$ g++ main.cpp Camion.cpp Moto.cpp Chaufeur.cpp Moteur.cpp Vehicule.cpp Personne.cpp -o main
+henri@SH:~/DocProjet/C++/REV_POOS7$ ./main 
+============= Creation de moteur ============= 
+Un moteur de type: Diesel demmare avec un grondement
+Un moteur de type: Essence demmare avec un grondement
+============ Creation de vehicule ============== 
+ ============  Utilisation de moto ============ 
+ Un Moto de Marque: Honda demmare
+Un Moto de Marque : Honda fait Wheelie, wao!! 
+Un Moto de Marque : Hondase penche dans le virage 
+ Vehicule de marque : marque :Honda model : XF34 annee : 2024
+ Un Moto de Moteur type :Essence
+ Un Moto de Marque: Honda s'arrete 
+ ========= Utilisation de Camion ============ 
+un camion de marque :  Volvo demmare avec un grondement 
+un camion de marque :  Volvo  s' arrete ! 
+ Vehicule de marque : marque :Volvo model : 34DF annee : 2022
+Vouz avez fait un  chargement de 10tonne, Il nous reste 10tonne  a charger 
+ Votre chargement est de 50%
+ ============ Creation de Chaufeur ============ 
+ Je m'appele , Henri  J'ai l'age de 26ans
+Num permis df3444, de categorie Permis :
+C
+D
+E
+ Le chaufeur : Henri peut conduire de :  Vehicule de marque : marque :Volvo model : 34DF annee : 2022
+ Le chaufeur : Henri peut conduire de :  Vehicule de marque : marque :Volvo model : 34DF annee : 2022
+ Le chaufeur : Henri peut conduire de :  Vehicule de marque : marque :Volvo model : 34DF annee : 2022
+ === Destruction de Camion ===
+=== Destruction de vehicule est appele ===
+==== Destruction de Moto  =====
+=== Destruction de vehicule est appele ===
+ ==============   Fin de demonstration ============ 
